@@ -363,6 +363,14 @@ button.primary.loading { opacity: 0.72; pointer-events: none; }
   font-size: 0.92rem;
 }
 
+.social-link {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.social-link:hover { text-decoration: underline; }
+
 .card-actions button {
   padding: 7px 12px;
   border: 1px solid var(--line);
